@@ -1,0 +1,39 @@
+{
+  "title": "Homestar Field Hub",
+  "sections": [
+    {
+      "name": "Forms",
+      "tiles": [
+        {
+          "label": "FLHA",
+          "sub": "Field Level Hazard Assessment",
+          "icon": "⚠️",
+          "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=1fP6u4_WPkmZeqBAdAbevdf7YeGJ-G9GuKROwtiwhJlURDZCUTREUkk4U1pLNTlCR1JaMVA3MENZQS4u"
+        },
+        {
+          "label": "Change Order",
+          "sub": "Submit a change order",
+          "icon": "📝",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "name": "Work",
+      "tiles": [
+        {
+          "label": "Hammertime",
+          "sub": "Crews and schedule",
+          "icon": "👷",
+          "url": ""
+        },
+        {
+          "label": "SharePoint",
+          "sub": "Project files",
+          "icon": "📁",
+          "url": ""
+        }
+      ]
+    }
+  ]
+}
